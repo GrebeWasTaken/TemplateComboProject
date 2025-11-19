@@ -48,8 +48,8 @@ string reformatTime(const string& time24){
   try{
     return formatTimeToAMPM(hours,minutes);
   }
-  catch{
-    
+  catch (logic_error&){
+    return "???";
   }
 }
 
