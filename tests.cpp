@@ -29,6 +29,12 @@ string formatTimeToAMPM(int hours, int minutes){
   if (hours < 0 || hours > 23 || minutes < 0 || minutes > 59){
     throw logic_error("Invalid time");
   }
+
+  bool isPM = (hours >= 12);
+  int hour12 = hours % 12;
+  if (hour12 == 0){
+    hour 12 = 12;
+  }
 }
 
 // string reformatTime(const string& time24)
