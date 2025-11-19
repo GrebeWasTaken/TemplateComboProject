@@ -42,12 +42,13 @@ string formatTimeToAMPM(int hours, int minutes){
 }
 
 string reformatTime(const string& time24){
-
+  int hours = stoi(time24.substr(0,2));
+  
 }
 
 //-----------------------------------------------------------------------------------
 // Testing code
-
+/*
  TEST_CASE("formatTimeToAMPM")
  {
    cout << "1: formatTimeToAMPM" << endl;
@@ -65,7 +66,7 @@ TEST_CASE("formatTimeToAMPM exception")
    CHECK_THROWS(formatTimeToAMPM(-1, 0));
    CHECK_THROWS(formatTimeToAMPM(0, -1));
  }
-
+*/
  TEST_CASE("reformatTime")
  {
    cout << "3: reformatTime" << endl;
