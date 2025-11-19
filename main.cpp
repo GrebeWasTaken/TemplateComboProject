@@ -1,38 +1,40 @@
 #include <format>
-#include <iostream>
-#include <string>
 #include <fstream>
 #include <iomanip>
+#include <iostream>
+#include <string>
 
 using namespace std;
 // Functions to write.
 // You do NOT need to write doxygen comments for these. You may add extra helper
 // functions if you want. Work on them one at a time.
 
-string formatTimeToAMPM(int hours, int minutes){
-  if (hours < 0 || hours > 23 || minutes < 0 || minutes > 59){
+string formatTimeToAMPM(int hours, int minutes)
+{
+  if (hours < 0 || hours > 23 || minutes < 0 || minutes > 59) {
     throw logic_error("Invalid time");
   }
 
   bool isPM = (hours >= 12);
   int hour12 = hours % 12;
-  if (hour12 == 0){
+  if (hour12 == 0) {
     hour12 = 12;
   }
 
   ostringstream out;
-  out << hour12 << ":" << setw(2) << setfill('0') << minutes << " " << (isPM ? "PM" : "AM");
+  out << hour12 << ":" << setw(2) << setfill('0') << minutes << " "
+      << (isPM ? "PM" : "AM");
   return out.str();
 }
 
-string reformatTime(const string& time24){
-  int hours = stoi(time24.substr(0,2));
-  int minutes = stoi(time24.substr(3,2));
+string reformatTime(const string& time24)
+{
+  int hours = stoi(time24.substr(0, 2));
+  int minutes = stoi(time24.substr(3, 2));
 
-  try{
-    return formatTimeToAMPM(hours,minutes);
-  }
-  catch (logic_error&){
+  try {
+    return formatTimeToAMPM(hours, minutes);
+  } catch (logic_error&) {
     return "???";
   }
 }
@@ -40,5 +42,13 @@ string reformatTime(const string& time24){
 int main()
 {
   string targetUser;
-  cout << "enter username: "
+  cout << "enter username: ";
+  cin >> targetUser;
+
+  cout << "\n\n";
+
+  ifstream inFile("WebLog.txt");
+  if(!inFile){
+    return 1;
+  }
 }
