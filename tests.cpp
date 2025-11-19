@@ -55,7 +55,7 @@ string reformatTime(const string& time24){
 
 //-----------------------------------------------------------------------------------
 // Testing code
-/*
+
  TEST_CASE("formatTimeToAMPM")
  {
    cout << "1: formatTimeToAMPM" << endl;
@@ -73,7 +73,7 @@ TEST_CASE("formatTimeToAMPM exception")
    CHECK_THROWS(formatTimeToAMPM(-1, 0));
    CHECK_THROWS(formatTimeToAMPM(0, -1));
  }
-*/
+
  TEST_CASE("reformatTime")
  {
    cout << "3: reformatTime" << endl;
