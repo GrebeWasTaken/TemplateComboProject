@@ -25,7 +25,9 @@ using namespace std;
 // You do NOT need to write doxygen comments for these. You may add extra helper
 // functions if you want. Work on them one at a time.
 
-// string formatTimeToAMPM(int hours, int minutes)
+string formatTimeToAMPM(int hours, int minutes){
+  if ()
+}
 
 // string reformatTime(const string& time24)
 
