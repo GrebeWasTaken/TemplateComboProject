@@ -52,4 +52,6 @@ int main()
     cerr << "Error opening WebLog.txt\n";
     return 1;
   }
+
+  cout << left << setw(20) << "Name" << setw(20) << "Time" << right << setw(10) << "minutes" << "\n";
 }
