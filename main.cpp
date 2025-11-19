@@ -48,10 +48,12 @@ int main()
   cout << "\n\n";
 
   ifstream inFile("WebLog.txt");
-  if(!inFile){
+  if (!inFile) {
     cerr << "Error opening WebLog.txt\n";
     return 1;
   }
 
-  cout << left << setw(20) << "Name" << setw(20) << "Time" << right << setw(10) << "minutes" << "\n";
+  cout << left << setw(20) << "Name" << setw(20) << "Time" << right << setw(10)
+       << "minutes" << "\n";
+  cout << "---------------------------------------------\n";
 }
