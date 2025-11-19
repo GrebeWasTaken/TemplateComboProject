@@ -73,7 +73,7 @@ int main()
 
   cout << "--------------------------------------------------\n";
 
-  cout << left << setw(40) << "Total minutes" << right << setw(10) 
+  cout << left << setw(40) << "Total minutes:" << right 
       << totalMinutes << "\n";
 
   return 0;
