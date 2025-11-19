@@ -26,7 +26,7 @@ using namespace std;
 // functions if you want. Work on them one at a time.
 
 string formatTimeToAMPM(int hours, int minutes){
-  if ()
+  if (hours < 0 || hours >)
 }
 
 // string reformatTime(const string& time24)
