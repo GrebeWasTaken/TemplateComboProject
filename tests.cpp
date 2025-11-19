@@ -33,7 +33,7 @@ string formatTimeToAMPM(int hours, int minutes){
   bool isPM = (hours >= 12);
   int hour12 = hours % 12;
   if (hour12 == 0){
-    hour 12 = 12;
+    hour12 = 12;
   }
 }
 
