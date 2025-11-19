@@ -41,7 +41,9 @@ string formatTimeToAMPM(int hours, int minutes){
   return out.str();
 }
 
-// string reformatTime(const string& time24)
+string reformatTime(const string& time24){
+  
+}
 
 //-----------------------------------------------------------------------------------
 // Testing code
