@@ -61,6 +61,11 @@ int main()
   int minutes;
   int totalMinutes = 0;
 
-  while (inFile >> ip >>)
+  while (inFile >> ip >> user >> time24 >> minutes){
+    if (user == targetUser){
+      string time12 = reformatTime(time24);
+      cout << left << setw(20) << "Name" << setw(20) << "Time" << right << setw(10)
+    }
+  }
 
 }
