@@ -37,7 +37,7 @@ string formatTimeToAMPM(int hours, int minutes){
   }
 
   ostringstream out;
-  out << hour12 << ":" << minutes << (isPM ? "PM" : "AM");
+  out << hour12 << ":" << minutes << setw(2) << setfill('0') << " " << (isPM ? "PM" : "AM");
   return out.str();
 }
 
