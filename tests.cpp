@@ -27,7 +27,7 @@ using namespace std;
 
 string formatTimeToAMPM(int hours, int minutes){
   if (hours < 0 || hours > 23 || minutes < 0 || minutes > 59){
-    throw logic_error("Invalid time";)
+    throw logic_error("Invalid time");
   }
 }
 
@@ -45,14 +45,14 @@ string formatTimeToAMPM(int hours, int minutes){
 //   CHECK(formatTimeToAMPM(0, 0) == "12:00 AM");
 // }
 
-// TEST_CASE("formatTimeToAMPM exception")
-// {
-//   cout << "2: formatTimeToAMPM exception handling" << endl;
-//   CHECK_THROWS(formatTimeToAMPM(24, 0));
-//   CHECK_THROWS(formatTimeToAMPM(12, 60));
-//   CHECK_THROWS(formatTimeToAMPM(-1, 0));
-//   CHECK_THROWS(formatTimeToAMPM(0, -1));
-// }
+TEST_CASE("formatTimeToAMPM exception")
+ {
+   cout << "2: formatTimeToAMPM exception handling" << endl;
+   CHECK_THROWS(formatTimeToAMPM(24, 0));
+   CHECK_THROWS(formatTimeToAMPM(12, 60));
+   CHECK_THROWS(formatTimeToAMPM(-1, 0));
+   CHECK_THROWS(formatTimeToAMPM(0, -1));
+ }
 
 // TEST_CASE("reformatTime")
 // {
