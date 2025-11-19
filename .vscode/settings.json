@@ -13,4 +13,7 @@
     "extensions.ignoreRecommendations": true,
     "workbench.remoteIndicator.showExtensionRecommendations": false,
     "chat.disableAIFeatures": true,
+    "files.associations": {
+        "iostream": "cpp"
+    },
 }
