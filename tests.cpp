@@ -43,6 +43,8 @@ string formatTimeToAMPM(int hours, int minutes){
 
 string reformatTime(const string& time24){
   int hours = stoi(time24.substr(0,2));
+  int minutes = stoi(time24.substr(3,2));
+
   
 }
 
