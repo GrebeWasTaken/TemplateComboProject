@@ -58,5 +58,9 @@ int main()
   cout << "--------------------------------------------------\n";
 
   string ip,user,time24;
+  int minutes;
+  int totalMinutes = 0;
+
   
+
 }
