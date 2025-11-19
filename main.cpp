@@ -1,11 +1,6 @@
 #include <iostream>
 
 using namespace std;
-#include <format>
-#include <iostream>
-#include <string>
-using namespace std;
-
 // Functions to write.
 // You do NOT need to write doxygen comments for these. You may add extra helper
 // functions if you want. Work on them one at a time.
