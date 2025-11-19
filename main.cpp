@@ -61,6 +61,6 @@ int main()
   int minutes;
   int totalMinutes = 0;
 
-  
+  while (inFile >> ip >>)
 
 }
