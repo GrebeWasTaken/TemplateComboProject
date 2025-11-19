@@ -36,7 +36,8 @@ string reformatTime(const string& time24){
     return "???";
   }
 }
+
 int main()
 {
-  cout << "Hello world" << endl;
+  
 }
