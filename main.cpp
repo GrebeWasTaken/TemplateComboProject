@@ -53,7 +53,7 @@ int main()
     return 1;
   }
 
-  cout << left << setw(20) << "Name" << setw(20) << "Time" << right << setw(10)
+  cout << left << setw(20) << "Name" << setw(20) << "Time" << right
        << "minutes" << "\n";
   cout << "--------------------------------------------------\n";
 
@@ -64,8 +64,8 @@ int main()
   while (inFile >> ip >> user >> time24 >> minutes){
     if (user == targetUser){
       string time12 = reformatTime(time24);
-      cout << left << setw(20) << user << setw(20) << time12 << right << setw(10) 
-      << minutes << "\n";
+      cout << left << setw(20) << user << setw(20) << time12 << right <<
+      minutes << "\n";
 
       totalMinutes += minutes;
     }
