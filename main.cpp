@@ -49,6 +49,7 @@ int main()
 
   ifstream inFile("WebLog.txt");
   if(!inFile){
+    cerr << "Error opening WebLog.txt\n";
     return 1;
   }
 }
