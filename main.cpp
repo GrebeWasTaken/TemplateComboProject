@@ -39,5 +39,6 @@ string reformatTime(const string& time24){
 
 int main()
 {
-  
+  string targetUser;
+  cout << "enter username: "
 }
